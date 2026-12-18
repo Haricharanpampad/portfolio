@@ -8,7 +8,7 @@ export const profile = {
   email: 'haricharan4234@gmail.com',
   summary:
     'CSE (AI & ML) undergraduate with strong foundations in Python, OOP, DSA, and backend API engineering. Hands-on experience building hybrid RAG pipelines (Dense, BM25, Reciprocal Rank Fusion), RAG evaluation engines (Hit Rate@k, MRR@k, LLM-as-a-Judge), FastAPI REST backends with Pydantic validation, and LLM tool-calling apps with rule-based fallbacks.',
-  resumeUrl: '/Haricharan_Python_AI_Intern_Tailored_v3.docx',
+  resumeUrl: `${import.meta.env.BASE_URL}Haricharan_Python_AI_Intern_Tailored_v3.docx`,
   resumeFilename: 'Haricharan_Pampad_Resume.docx',
   links: {
     github: 'https://github.com/Haricharanpampad',
